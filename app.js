@@ -49,105 +49,108 @@ console.log("==========================================");
 
 // Answer9
 
-// // default color names
-// var colors = ["Red", "Green", "Blue", "Yellow"];
-// console.log("Original colors:", colors);
+// default color names
+var colors = ["Red", "Green", "Blue", "Yellow"];
+console.log("Original colors:", colors);
 
-// // (a) Add color to the beginning
-// var addBeginning = prompt("Which color do you want to add to the beginning?");
-// colors.unshift(addBeginning);
-// console.log("After adding color to the beginning:", colors);
+// (a) Add color to the beginning
+var addBeginning = prompt("Which color do you want to add to the beginning?");
+colors.unshift(addBeginning);
+console.log("After adding color to the beginning:", colors);
 
-// // (b) Add color to the end
-// var addEnd = prompt("Which color do you want to add to the end?");
-// colors.push(addEnd);
-// console.log("After adding color to the end:", colors);
+// (b) Add color to the end
+var addEnd = prompt("Which color do you want to add to the end?");
+colors.push(addEnd);
+console.log("After adding color to the end:", colors);
 
-// // (c) Add two more colors to the beginning
-// colors.unshift("Orange", "Purple");
-// console.log("After adding two more colors to the beginning:", colors);
+// (c) Add two more colors to the beginning
+colors.unshift("Orange", "Purple");
+console.log("After adding two more colors to the beginning:", colors);
 
-// // (d) Delete the first color
-// colors.shift();
-// console.log("After deleting the first color:", colors);
+// (d) Delete the first color
+colors.shift();
+console.log("After deleting the first color:", colors);
 
-// // (e) Delete the last color
-// colors.pop();
-// console.log("After deleting the last color:", colors);
+// (e) Delete the last color
+colors.pop();
+console.log("After deleting the last color:", colors);
 
-// // (f) Add color according to user defined place
-// var indexToAdd = +prompt("At which index do you want to add a color?");
-// var colorToAdd = prompt("Which color do you want to add?");
-// colors.splice(indexToAdd, 0, colorToAdd);
-// console.log("After adding color at index " + indexToAdd + ":", colors);
+// (f) Add color according to user defined place
+var indexToAdd = +prompt("At which index do you want to add a color?");
+var colorToAdd = prompt("Which color do you want to add?");
+colors.splice(indexToAdd, 0, colorToAdd);
+console.log("After adding color at index " + indexToAdd + ":", colors);
 
-// // (g) Delete colors according to user defined place
-// var indexToDelete = +prompt("At which index do you want to delete color(s)?");
-// var numToDelete = +prompt("How many colors do you want to delete?");
-// colors.splice(indexToDelete, numToDelete);
-// console.log("After deleting colors from index " + indexToDelete + ":", colors);
+// (g) Delete colors according to user defined place
+var indexToDelete = +prompt("At which index do you want to delete color(s)?");
+var numToDelete = +prompt("How many colors do you want to delete?");
+colors.splice(indexToDelete, numToDelete);
+console.log("After deleting colors from index " + indexToDelete + ":", colors);
 
-// // Final message
-// alert("Check the console to see the color list updates step by step!");
+// Final message
+alert("Check the console to see the color list updates step by step!");
 
 // Answer10
-// // student scores
-// var studentScores = [320, 230, 480, 120];
 
-// // original scores
-// console.log("Scores of Students: " + studentScores);
-// alert("Original Scores: " + studentScores);
+// student scores
+var studentScores = [320, 230, 480, 120];
 
-// // Sort the array in ascending order
-// studentScores.sort();
+// original scores
+console.log("Scores of Students: " + studentScores);
+alert("Original Scores: " + studentScores);
 
-// // sorted scores
-// console.log("Ordered Scores of Students: " + studentScores);
-// alert("Ordered Scores: " + studentScores);
+// Sort the array in ascending order
+studentScores.sort();
+
+// sorted scores
+console.log("Ordered Scores of Students: " + studentScores);
+alert("Ordered Scores: " + studentScores);
 
 // Answer11
-// // city names
-// var cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
-// console.log("Cities of Pakistan: " + cities);
-// alert("Cities of Pakistan: " + cities);
+
+// city names
+var cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+console.log("Cities of Pakistan: " + cities);
+alert("Cities of Pakistan: " + cities);
 
 
-// // Copy 3 elements
-// var selectedCities = cities.slice(1, 4);
+// Copy 3 elements
+var selectedCities = cities.slice(1, 4);
 
-// // Display selected cities
-// console.log("Selected Cities: " + selectedCities);
-// alert("Selected Cities: " + selectedCities);
+// Display selected cities
+console.log("Selected Cities: " + selectedCities);
+alert("Selected Cities: " + selectedCities);
 
 // // Answer12
-// var arr = ["This ", " is ", " my ", " cat"];
 
-// // Create a single string using join()
-// var singleString = arr.join("");
+var arr = ["This ", " is ", " my ", " cat"];
 
-// console.log(singleString);
-// alert("The joined string is: " + singleString);
+// Create a single string using join()
+var singleString = arr.join("");
 
-// Answer13
-// var items = [];
+console.log(singleString);
+alert("The joined string is: " + singleString);
 
-// // Store values one by one
-// items[0] = "first";
-// items[1] = "second";
-// items[2] = "third";
-// items[3] = "fourth";
+Answer13
+var items = [];
 
-// // stored in a FIFO Structure
-// var firstItem = items[0];
-// var secondItem = items[1];
-// var thirdItem = items[2];
-// var fourthItem = items[3];
+// Store values one by one
+items[0] = "first";
+items[1] = "second";
+items[2] = "third";
+items[3] = "fourth";
 
-// console.log("Items in FIFO order:");
-// console.log(firstItem);   
-// console.log(secondItem);  
-// console.log(thirdItem);   
-// console.log(fourthItem);  
+// stored in a FIFO Structure
+var firstItem = items[0];
+var secondItem = items[1];
+var thirdItem = items[2];
+var fourthItem = items[3];
+
+console.log("Items in FIFO order:");
+console.log(firstItem);   
+console.log(secondItem);  
+console.log(thirdItem);   
+console.log(fourthItem);  
 
 // Answer14
 var items = [];
@@ -187,7 +190,7 @@ console.log("6. " + phoneManufacturers[5]);
 var multiArray = [ [], [], [] ];
 console.log(multiArray);
 
-// chapter 17 Answer1
+// chapter 17 Answer2
 var matrix = [
     [0, 1, 2, 3],
     [1, 0, 1, 2],
